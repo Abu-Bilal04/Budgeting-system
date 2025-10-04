@@ -1,0 +1,15 @@
+
+{
+	"cols": [{
+		"name": "Category"
+	}, {
+		"name": "Value"
+	}],
+	"data": [
+		["Axx", 1],
+		["Bxx", 2],
+		["Cxx", 2],
+		["Dxx", 4],
+		["Exx", 3]
+	]
+}
